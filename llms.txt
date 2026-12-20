@@ -1,5 +1,5 @@
 # Kelvin's Website
-My personal website built with Tailwind CSS to showcase my interests and facts.
+My personal website built with Tailwind CSS to showcase my projects, interests, and facts.
 
 ## Links
 - [Live Demo](https://kelviny.dev)
